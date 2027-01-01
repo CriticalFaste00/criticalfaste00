@@ -10,6 +10,10 @@
 - 💬 Bana **Python temelleri, Ağ, Siber Güvenlik** hakkında sorular sorabilirsiniz
 - 📫 Bana nasıl ulaşabilirsiniz: **criticalfast81@gmail.com**
 
+<h3 align="left">Benimle bağlantı kurun:</h3>
+<p align="left">
+</p>
+
 <h3 align="left">Diller ve Araçlar:</h3>
 <p align="left">
   <a href="https://git-scm.com" target="_blank" rel="noreferrer">
