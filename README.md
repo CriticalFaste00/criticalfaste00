@@ -6,7 +6,7 @@
 
 - 💬 Bana **Python temelleri, Ağ, Siber Güvenlik** hakkında sorular sorabilirsiniz
 
-- 📫 Bana nasıl ulaşabilirsiniz: **criticalfast81@gmail.com**
+- 📫 Bana nasıl ulaşabilirsiniz: **criticalfast@gmail.com**
 
 <h3 align="left">Diller ve Araçlar:</h3>
 <p align="left">
