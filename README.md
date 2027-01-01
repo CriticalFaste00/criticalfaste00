@@ -16,10 +16,10 @@
 <p> <h3>
 
 Diller ve Araçlar:</h3> <p>
-<a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.linux.org/" <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.python.org" <a><p><img target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt
 
-<p><img align="left" <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=criticalfaste00&show_icons=true&locale=en&layout=compact" alt="criticalfaste00" /></p>
+="python" width="40" height="40"/> </a></p><p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=criticalfaste00&show_icons=true&locale=en&layout=compact" alt="criticalfaste00" /></p>
 
-<p> <img align="center" src="https://github-readme-stats.vercel.app/api?username=criticalfaste00&show_icons=true&locale=en" alt="criticalfaste00" /></p>
+<p> <img align="center" src="https://github-readme-stats.vercel.app/api?username=criticalfaste00&show_icons=true&locale=en" alt="criticalfaste00" /></p> /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=criticalfaste00&" alt="criticalfaste00" /></p>
