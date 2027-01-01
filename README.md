@@ -1,6 +1,4 @@
 <h1 align="center">Merhaba 👋, ben CriticalFaste</h1>
-- 🔭 Şu anda [Python Port Tarayıcı](https://github.com/CriticalFaste00) üzerinde çalışıyorum
-
 - 🌱 Şu anda **Siber Güvenlik, Linux, Ağ ve Python** öğreniyorum
 
 - 💬 Bana **Python temelleri, Ağ ve Siber Güvenlik** hakkında sorular sorabilirsiniz
@@ -12,8 +10,8 @@
 </p>
 
 <h3 align="left">Diller ve Araçlar:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img <a href="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="left"> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img <a><p><img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a></p>
 
-<p> <img align="center" <p><img align="center" src="https://github-readme-stats.vercel.app/api?username=criticalfaste00&show_icons=true&locale=en" alt="criticalfaste00" /></p>
+<p> <img align="center" src="https://github-readme-stats.vercel.app/api?username=criticalfaste00&show_icons=true&locale=en" alt="criticalfaste00" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=criticalfaste00&" alt="criticalfaste00" /></p>
